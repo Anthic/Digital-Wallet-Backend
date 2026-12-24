@@ -1,2 +1,5 @@
+# env files (restored)
+.env
+
 node_modules/
 .vercel
